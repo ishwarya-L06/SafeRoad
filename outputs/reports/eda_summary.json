@@ -1,0 +1,163 @@
+{
+  "total_records": 513801,
+  "total_casualties": 652821,
+  "total_vehicles": 937265,
+  "mean_casualties": 1.271,
+  "mean_vehicles": 1.824,
+  "by_year": {
+    "2021": 101087,
+    "2022": 106004,
+    "2023": 104258,
+    "2024": 100927,
+    "2025": 101525
+  },
+  "by_month": {
+    "Jan": 39815,
+    "Feb": 35179,
+    "Mar": 40094,
+    "Apr": 40107,
+    "May": 45204,
+    "Jun": 46511,
+    "Jul": 45204,
+    "Aug": 42591,
+    "Sep": 45083,
+    "Oct": 45870,
+    "Nov": 46835,
+    "Dec": 41308
+  },
+  "by_day": {
+    "Monday": 70677,
+    "Tuesday": 74829,
+    "Wednesday": 76671,
+    "Thursday": 77954,
+    "Friday": 85311,
+    "Saturday": 70578,
+    "Sunday": 57781
+  },
+  "by_severity": {
+    "Slight": 389435,
+    "Serious": 116813,
+    "Fatal": 7553
+  },
+  "by_road_type": {
+    "Single carriageway": 373065,
+    "Dual carriageway": 76119,
+    "Roundabout": 31178,
+    "Unknown": 13060,
+    "One way street": 11550,
+    "Slip road": 8829
+  },
+  "by_speed_limit": {
+    "30 mph": 267325,
+    "20 mph": 88096,
+    "60 mph": 62703,
+    "40 mph": 44750,
+    "70 mph": 28258,
+    "50 mph": 22666,
+    "Unknown": 3
+  },
+  "by_weather": {
+    "Fine no high winds": 413632,
+    "Raining no high winds": 55834,
+    "Other": 15955,
+    "Unknown": 14566,
+    "Raining + high winds": 5173,
+    "Fine + high winds": 4472,
+    "Fog or mist": 2128,
+    "Snowing no high winds": 1791,
+    "Snowing + high winds": 238,
+    "Unknown / missing": 12
+  },
+  "by_lighting": {
+    "Daylight": 368193,
+    "Darkness \u2013 lights lit": 105834,
+    "Darkness \u2013 no lighting": 27438,
+    "Darkness \u2013 lighting unknown": 8596,
+    "Darkness \u2013 lights unlit": 3706,
+    "Unknown / missing": 34
+  },
+  "by_road_surface": {
+    "Dry": 374268,
+    "Wet or damp": 120572,
+    "Unknown": 6721,
+    "Frost or ice": 6668,
+    "Unknown / missing": 3527,
+    "Snow": 1257,
+    "Flood (>3cm)": 788
+  },
+  "top_regions": {
+    "Metropolitan Police": 110585,
+    "West Midlands": 23672,
+    "Police Scotland": 20530,
+    "West Yorkshire": 20485,
+    "Kent": 18400,
+    "Hampshire": 17000,
+    "Sussex": 16939,
+    "Thames Valley": 15062,
+    "Essex": 14207,
+    "Devon and Cornwall": 14036,
+    "Greater Manchester": 13846,
+    "Lancashire": 13696,
+    "Surrey": 12954,
+    "Avon and Somerset": 12018,
+    "South Yorkshire": 10495
+  },
+  "valid_coords_count": 513748,
+  "correlation_matrix": {
+    "collision_severity": {
+      "collision_severity": 1.0,
+      "number_of_vehicles": 0.063,
+      "number_of_casualties": -0.091,
+      "speed_limit_clean": -0.1,
+      "hour": -0.001,
+      "day_of_week": 0.001
+    },
+    "number_of_vehicles": {
+      "collision_severity": 0.063,
+      "number_of_vehicles": 1.0,
+      "number_of_casualties": 0.198,
+      "speed_limit_clean": 0.092,
+      "hour": 0.009,
+      "day_of_week": -0.0
+    },
+    "number_of_casualties": {
+      "collision_severity": -0.091,
+      "number_of_vehicles": 0.198,
+      "number_of_casualties": 1.0,
+      "speed_limit_clean": 0.173,
+      "hour": 0.016,
+      "day_of_week": -0.0
+    },
+    "speed_limit_clean": {
+      "collision_severity": -0.1,
+      "number_of_vehicles": 0.092,
+      "number_of_casualties": 0.173,
+      "speed_limit_clean": 1.0,
+      "hour": -0.046,
+      "day_of_week": -0.011
+    },
+    "hour": {
+      "collision_severity": -0.001,
+      "number_of_vehicles": 0.009,
+      "number_of_casualties": 0.016,
+      "speed_limit_clean": -0.046,
+      "hour": 1.0,
+      "day_of_week": 0.038
+    },
+    "day_of_week": {
+      "collision_severity": 0.001,
+      "number_of_vehicles": -0.0,
+      "number_of_casualties": -0.0,
+      "speed_limit_clean": -0.011,
+      "hour": 0.038,
+      "day_of_week": 1.0
+    }
+  },
+  "exposure_note": "Raw collision counts are NOT exposure-adjusted accident risk. Traffic-volume data (vehicle-miles travelled) would be required for true rate comparisons.",
+  "saved_charts": [
+    "C:\\Users\\ADMIN\\SafeRoad\\outputs\\graphs\\eda_yearly_and_severity.png",
+    "C:\\Users\\ADMIN\\SafeRoad\\outputs\\graphs\\eda_temporal_patterns.png",
+    "C:\\Users\\ADMIN\\SafeRoad\\outputs\\graphs\\eda_year_month_heatmap.png",
+    "C:\\Users\\ADMIN\\SafeRoad\\outputs\\graphs\\eda_correlation_heatmap.png"
+  ]
+}

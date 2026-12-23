@@ -1,0 +1,54 @@
+{
+  "model_name": "Ridge Regression (alpha=15)",
+  "target": "monthly_collision_count",
+  "date_range": "2021-01 to 2025-12",
+  "total_months_observed": 60,
+  "zero_count_months": 0,
+  "train_months": 48,
+  "test_months": 12,
+  "test_period": "2025-01 to 2025-12",
+  "cv_splits": 4,
+  "cv_RMSE_mean": 572.28,
+  "features": [
+    "time_idx",
+    "days_in_month",
+    "n_fridays",
+    "is_lockdown",
+    "m_1",
+    "m_2",
+    "m_3",
+    "m_4",
+    "m_5",
+    "m_6",
+    "m_7",
+    "m_8",
+    "m_9",
+    "m_10",
+    "m_11",
+    "m_12"
+  ],
+  "hyperparameters": {
+    "alpha": 15.0,
+    "scaler": "StandardScaler"
+  },
+  "metrics": {
+    "MAE": 180.11,
+    "RMSE": 203.64,
+    "R2": 0.8168
+  },
+  "previous_baseline": {
+    "model_name": "Random Forest Regressor",
+    "MAE": 327.23,
+    "RMSE": 400.82,
+    "R2": 0.2903
+  },
+  "trained_at_utc": "2026-12-23T08:56:51.204126+00:00",
+  "note": "Regularized Ridge regression trained on complete 60-month history using trend, month seasonality indicators, calendar days/Fridays, and an explicit 2021 lockdown indicator. Forecasts are statistical estimates, not exact crash predictions.",
+  "best_model": "Ridge Regression (alpha=15)",
+  "best_model_metrics": {
+    "test_MAE": 180.11,
+    "test_RMSE": 203.64,
+    "test_R2": 0.8168,
+    "cv_RMSE_mean": 572.28
+  }
+}

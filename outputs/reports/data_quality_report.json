@@ -1,0 +1,326 @@
+{
+  "schema": {
+    "row_count": 513801,
+    "column_count": 44,
+    "columns": [
+      "collision_index",
+      "collision_year",
+      "collision_ref_no",
+      "location_easting_osgr",
+      "location_northing_osgr",
+      "longitude",
+      "latitude",
+      "police_force",
+      "collision_severity",
+      "number_of_vehicles",
+      "number_of_casualties",
+      "date",
+      "day_of_week",
+      "time",
+      "local_authority_district",
+      "local_authority_ons_district",
+      "local_authority_highway",
+      "local_authority_highway_current",
+      "first_road_class",
+      "first_road_number",
+      "road_type",
+      "speed_limit",
+      "junction_detail_historic",
+      "junction_detail",
+      "junction_control",
+      "second_road_class",
+      "second_road_number",
+      "pedestrian_crossing_human_control_historic",
+      "pedestrian_crossing_physical_facilities_historic",
+      "pedestrian_crossing",
+      "light_conditions",
+      "weather_conditions",
+      "road_surface_conditions",
+      "special_conditions_at_site",
+      "carriageway_hazards_historic",
+      "carriageway_hazards",
+      "urban_or_rural_area",
+      "did_police_officer_attend_scene_of_accident",
+      "trunk_road_flag",
+      "lsoa_of_accident_location",
+      "enhanced_severity_collision",
+      "collision_injury_based",
+      "collision_adjusted_severity_serious",
+      "collision_adjusted_severity_slight"
+    ],
+    "numeric_columns": [
+      "collision_year",
+      "location_easting_osgr",
+      "location_northing_osgr",
+      "longitude",
+      "latitude",
+      "police_force",
+      "collision_severity",
+      "number_of_vehicles",
+      "number_of_casualties",
+      "day_of_week",
+      "local_authority_district",
+      "first_road_class",
+      "first_road_number",
+      "road_type",
+      "speed_limit",
+      "junction_detail_historic",
+      "junction_detail",
+      "junction_control",
+      "second_road_class",
+      "second_road_number",
+      "pedestrian_crossing_human_control_historic",
+      "pedestrian_crossing_physical_facilities_historic",
+      "pedestrian_crossing",
+      "light_conditions",
+      "weather_conditions",
+      "road_surface_conditions",
+      "special_conditions_at_site",
+      "carriageway_hazards_historic",
+      "carriageway_hazards",
+      "urban_or_rural_area",
+      "did_police_officer_attend_scene_of_accident",
+      "trunk_road_flag",
+      "enhanced_severity_collision",
+      "collision_injury_based",
+      "collision_adjusted_severity_serious",
+      "collision_adjusted_severity_slight"
+    ],
+    "categorical_columns": [
+      "collision_index",
+      "collision_ref_no",
+      "date",
+      "time",
+      "local_authority_ons_district",
+      "local_authority_highway",
+      "local_authority_highway_current",
+      "lsoa_of_accident_location"
+    ],
+    "dtypes": {
+      "collision_index": "str",
+      "collision_year": "int64",
+      "collision_ref_no": "str",
+      "location_easting_osgr": "float64",
+      "location_northing_osgr": "float64",
+      "longitude": "float64",
+      "latitude": "float64",
+      "police_force": "int64",
+      "collision_severity": "int64",
+      "number_of_vehicles": "int64",
+      "number_of_casualties": "int64",
+      "date": "str",
+      "day_of_week": "int64",
+      "time": "str",
+      "local_authority_district": "int64",
+      "local_authority_ons_district": "str",
+      "local_authority_highway": "str",
+      "local_authority_highway_current": "str",
+      "first_road_class": "int64",
+      "first_road_number": "int64",
+      "road_type": "int64",
+      "speed_limit": "int64",
+      "junction_detail_historic": "int64",
+      "junction_detail": "int64",
+      "junction_control": "int64",
+      "second_road_class": "int64",
+      "second_road_number": "int64",
+      "pedestrian_crossing_human_control_historic": "int64",
+      "pedestrian_crossing_physical_facilities_historic": "int64",
+      "pedestrian_crossing": "int64",
+      "light_conditions": "int64",
+      "weather_conditions": "int64",
+      "road_surface_conditions": "int64",
+      "special_conditions_at_site": "int64",
+      "carriageway_hazards_historic": "int64",
+      "carriageway_hazards": "int64",
+      "urban_or_rural_area": "int64",
+      "did_police_officer_attend_scene_of_accident": "int64",
+      "trunk_road_flag": "int64",
+      "lsoa_of_accident_location": "str",
+      "enhanced_severity_collision": "int64",
+      "collision_injury_based": "int64",
+      "collision_adjusted_severity_serious": "float64",
+      "collision_adjusted_severity_slight": "float64"
+    },
+    "detected_columns": {
+      "weather": "weather_conditions",
+      "lighting": "light_conditions",
+      "road_surface": "road_surface_conditions"
+    }
+  },
+  "duplicates": {
+    "total_rows": 513801,
+    "exact_duplicate_rows": 0,
+    "duplicate_collision_index": 0
+  },
+  "cleaning_summary": {
+    "rows_raw": 513801,
+    "rows_cleaned": 513801,
+    "columns_raw": 44,
+    "columns_cleaned": 67,
+    "year_min": 2021,
+    "year_max": 2025,
+    "date_min": "2021-01-01",
+    "date_max": "2025-12-31",
+    "valid_coord_rows": 513748,
+    "invalid_coord_rows": 53,
+    "notes": [
+      "No exact duplicate rows detected; all records retained.",
+      "Parsed 'date' column (DD/MM/YYYY); unparseable dates: 0.",
+      "Parsed 'time' into hour/minute/time_of_day; invalid times: 0.",
+      "Validated UK coordinates (lat (49.5, 61.5), lon (-8.8, 2.2)); 53 records missing/invalid coords retained for non-spatial analytics."
+    ],
+    "processed_at_utc": "2026-12-23T05:19:12.481680+00:00"
+  },
+  "top_sentinel_columns": [
+    {
+      "column": "local_authority_district",
+      "sentinel_minus1_count": 513607,
+      "sentinel_minus1_pct": 99.96
+    },
+    {
+      "column": "junction_control",
+      "sentinel_minus1_count": 217897,
+      "sentinel_minus1_pct": 42.41
+    },
+    {
+      "column": "enhanced_severity_collision",
+      "sentinel_minus1_count": 204752,
+      "sentinel_minus1_pct": 39.85
+    },
+    {
+      "column": "second_road_number",
+      "sentinel_minus1_count": 178098,
+      "sentinel_minus1_pct": 34.66
+    },
+    {
+      "column": "special_conditions_at_site",
+      "sentinel_minus1_count": 151370,
+      "sentinel_minus1_pct": 29.46
+    },
+    {
+      "column": "carriageway_hazards_historic",
+      "sentinel_minus1_count": 151367,
+      "sentinel_minus1_pct": 29.46
+    },
+    {
+      "column": "pedestrian_crossing_human_control_historic",
+      "sentinel_minus1_count": 150889,
+      "sentinel_minus1_pct": 29.37
+    },
+    {
+      "column": "pedestrian_crossing_physical_facilities_historic",
+      "sentinel_minus1_count": 150860,
+      "sentinel_minus1_pct": 29.36
+    },
+    {
+      "column": "junction_detail_historic",
+      "sentinel_minus1_count": 147476,
+      "sentinel_minus1_pct": 28.7
+    },
+    {
+      "column": "trunk_road_flag",
+      "sentinel_minus1_count": 36318,
+      "sentinel_minus1_pct": 7.07
+    },
+    {
+      "column": "lsoa_of_accident_location",
+      "sentinel_minus1_count": 20587,
+      "sentinel_minus1_pct": 4.01
+    },
+    {
+      "column": "junction_detail",
+      "sentinel_minus1_count": 19982,
+      "sentinel_minus1_pct": 3.89
+    },
+    {
+      "column": "second_road_class",
+      "sentinel_minus1_count": 11566,
+      "sentinel_minus1_pct": 2.25
+    },
+    {
+      "column": "pedestrian_crossing",
+      "sentinel_minus1_count": 11238,
+      "sentinel_minus1_pct": 2.19
+    },
+    {
+      "column": "carriageway_hazards",
+      "sentinel_minus1_count": 9891,
+      "sentinel_minus1_pct": 1.93
+    },
+    {
+      "column": "road_surface_conditions",
+      "sentinel_minus1_count": 3527,
+      "sentinel_minus1_pct": 0.69
+    },
+    {
+      "column": "local_authority_highway_current",
+      "sentinel_minus1_count": 53,
+      "sentinel_minus1_pct": 0.01
+    },
+    {
+      "column": "light_conditions",
+      "sentinel_minus1_count": 34,
+      "sentinel_minus1_pct": 0.01
+    },
+    {
+      "column": "first_road_class",
+      "sentinel_minus1_count": 6,
+      "sentinel_minus1_pct": 0.0
+    },
+    {
+      "column": "first_road_number",
+      "sentinel_minus1_count": 6,
+      "sentinel_minus1_pct": 0.0
+    },
+    {
+      "column": "speed_limit",
+      "sentinel_minus1_count": 3,
+      "sentinel_minus1_pct": 0.0
+    },
+    {
+      "column": "weather_conditions",
+      "sentinel_minus1_count": 12,
+      "sentinel_minus1_pct": 0.0
+    },
+    {
+      "column": "urban_or_rural_area",
+      "sentinel_minus1_count": 8,
+      "sentinel_minus1_pct": 0.0
+    }
+  ],
+  "explicit_nan_columns": [
+    {
+      "column": "location_easting_osgr",
+      "nan_count": 53,
+      "nan_pct": 0.0103
+    },
+    {
+      "column": "location_northing_osgr",
+      "nan_count": 53,
+      "nan_pct": 0.0103
+    },
+    {
+      "column": "longitude",
+      "nan_count": 53,
+      "nan_pct": 0.0103
+    },
+    {
+      "column": "latitude",
+      "nan_count": 53,
+      "nan_pct": 0.0103
+    }
+  ],
+  "year_counts": {
+    "2021": 101087,
+    "2022": 106004,
+    "2023": 104258,
+    "2024": 100927,
+    "2025": 101525
+  },
+  "severity_counts": {
+    "Slight": 389435,
+    "Serious": 116813,
+    "Fatal": 7553
+  }
+}

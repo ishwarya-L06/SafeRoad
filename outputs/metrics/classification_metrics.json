@@ -1,0 +1,191 @@
+{
+  "model_name": "HistGradientBoostingClassifier",
+  "target": "collision_severity (Fatal / Serious / Slight)",
+  "total_records": 513801,
+  "train_records_used": 200000,
+  "test_records": 102761,
+  "features_used": [
+    "collision_year",
+    "month",
+    "hour",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "speed_limit_clean",
+    "is_rural",
+    "is_darkness",
+    "is_dark_unlit",
+    "is_adverse_surface",
+    "is_adverse_weather",
+    "is_junction",
+    "is_rush_hour",
+    "is_night_late",
+    "has_ped_crossing",
+    "has_hazard",
+    "is_trunk",
+    "speed_x_rural",
+    "speed_x_dark_unlit",
+    "day_name",
+    "road_type_label",
+    "first_road_class_label",
+    "junction_detail_label",
+    "junction_control_label",
+    "light_label",
+    "weather_label",
+    "road_surface_label",
+    "area_type_label",
+    "region_label"
+  ],
+  "excluded_leakage_columns": [
+    "collision_index",
+    "collision_ref_no",
+    "enhanced_severity_collision",
+    "collision_injury_based",
+    "collision_adjusted_severity_serious",
+    "collision_adjusted_severity_slight",
+    "number_of_casualties",
+    "did_police_officer_attend_scene_of_accident",
+    "number_of_vehicles"
+  ],
+  "hyperparameters": {
+    "max_iter": 260,
+    "max_depth": 9,
+    "learning_rate": 0.06,
+    "min_samples_leaf": 35,
+    "l2_regularization": 1.5,
+    "class_weight_map": {
+      "Fatal": 10.0,
+      "Serious": 2.2,
+      "Slight": 1.0
+    }
+  },
+  "imbalance_strategy": "Stratified train/test split + tuned mild-strong sample weights (Fatal=10, Serious=2.2, Slight=1.0) optimising Weighted F1 with minority recall.",
+  "class_distribution": {
+    "Fatal": 7553,
+    "Serious": 116813,
+    "Slight": 389435
+  },
+  "class_distribution_pct": {
+    "Fatal": 1.47,
+    "Serious": 22.74,
+    "Slight": 75.79
+  },
+  "evaluation": {
+    "accuracy": 0.7132,
+    "weighted_precision": 0.6814,
+    "weighted_recall": 0.7132,
+    "weighted_f1": 0.6933,
+    "macro_precision": 0.4144,
+    "macro_recall": 0.401,
+    "macro_f1": 0.4032,
+    "roc_auc_weighted_ovr": 0.6358,
+    "roc_auc_macro_ovr": 0.6713,
+    "per_class": {
+      "Fatal": {
+        "precision": 0.0931,
+        "recall": 0.094,
+        "f1": 0.0935,
+        "support": 1511
+      },
+      "Serious": {
+        "precision": 0.3612,
+        "recall": 0.2428,
+        "f1": 0.2904,
+        "support": 23363
+      },
+      "Slight": {
+        "precision": 0.7889,
+        "recall": 0.8663,
+        "f1": 0.8258,
+        "support": 77887
+      }
+    },
+    "confusion_matrix": [
+      [
+        142,
+        499,
+        870
+      ],
+      [
+        507,
+        5673,
+        17183
+      ],
+      [
+        877,
+        9535,
+        67475
+      ]
+    ],
+    "labels": [
+      "Fatal",
+      "Serious",
+      "Slight"
+    ]
+  },
+  "previous_baseline": {
+    "model_name": "Random Forest",
+    "accuracy": 0.5359,
+    "weighted_f1": 0.5897,
+    "macro_f1": 0.3484,
+    "macro_recall": 0.4727
+  },
+  "trained_at_utc": "2026-12-23T08:56:51.204126+00:00",
+  "limitations": "Severe class imbalance (Fatal ~1.47%) limits precision on minority outcomes when using strictly pre-outcome road, weather, lighting, and region features. Output probabilities are statistical estimates, not guarantees of individual crash outcomes.",
+  "best_model": "HistGradientBoostingClassifier",
+  "best_model_evaluation": {
+    "accuracy": 0.7132,
+    "weighted_precision": 0.6814,
+    "weighted_recall": 0.7132,
+    "weighted_f1": 0.6933,
+    "macro_precision": 0.4144,
+    "macro_recall": 0.401,
+    "macro_f1": 0.4032,
+    "roc_auc_weighted_ovr": 0.6358,
+    "roc_auc_macro_ovr": 0.6713,
+    "per_class": {
+      "Fatal": {
+        "precision": 0.0931,
+        "recall": 0.094,
+        "f1": 0.0935,
+        "support": 1511
+      },
+      "Serious": {
+        "precision": 0.3612,
+        "recall": 0.2428,
+        "f1": 0.2904,
+        "support": 23363
+      },
+      "Slight": {
+        "precision": 0.7889,
+        "recall": 0.8663,
+        "f1": 0.8258,
+        "support": 77887
+      }
+    },
+    "confusion_matrix": [
+      [
+        142,
+        499,
+        870
+      ],
+      [
+        507,
+        5673,
+        17183
+      ],
+      [
+        877,
+        9535,
+        67475
+      ]
+    ],
+    "labels": [
+      "Fatal",
+      "Serious",
+      "Slight"
+    ]
+  }
+}
